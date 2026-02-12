@@ -1,0 +1,1 @@
+Developed a Machine Learning model to predict house prices using Linear Regression and Random Forest algorithms. Handled data preprocessing, categorical encoding, and model evaluation using MSE and R². Visualized predicted vs actual prices to assess performance.
